@@ -17,7 +17,7 @@
       font-display: swap;
       src: url("fonts/poppins-600.woff2") format("woff2");
     }
-    :root { --bg: #f0f0f0; --ink: #2f3a33; --muted: #6b766e; }
+    :root { --bg: #ececec; --ink: #2f3a33; --muted: #6b766e; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       background: var(--bg);
@@ -46,7 +46,16 @@
     }
     main { max-width: 1200px; margin: 0 auto; padding: 1rem 1.5rem 5rem; }
     img { display: block; width: 100%; height: auto; }
-    .hero { max-width: 900px; margin: 0 auto; }
+    .hero {
+      max-width: 900px; margin: 0 auto;
+      /* feather the render's edges into the page background */
+      -webkit-mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent),
+                          linear-gradient(to bottom, transparent, #000 5%, #000 95%, transparent);
+      -webkit-mask-composite: source-in;
+      mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent),
+                  linear-gradient(to bottom, transparent, #000 5%, #000 95%, transparent);
+      mask-composite: intersect;
+    }
     .grid {
       display: grid;
       grid-template-columns: 2fr 1fr;
@@ -69,7 +78,7 @@
     <h2>Grounding Yoga Mat</h2>
   </header>
   <main>
-    <img class="hero" src="images/mat-rolled.webp" width="1400" height="967"
+    <img class="hero" src="images/mat-rolled.webp" width="1400" height="970"
          alt="Resonant Forms Grounding Yoga Mat, rolled, jade green, with Resonant Forms logo">
     <div class="grid">
       <img src="images/mat-isometric.webp" width="1800" height="1043" loading="lazy"
