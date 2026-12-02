@@ -7,27 +7,38 @@
   <meta name="description" content="Resonant Forms Grounding Yoga Mat.">
   <meta property="og:title" content="Resonant Forms | Grounding Yoga Mat">
   <meta property="og:image" content="https://resonantforms.co/images/mat-rolled.webp">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/poppins-600.woff2" as="font" type="font/woff2" crossorigin>
   <style>
+    @font-face {
+      font-family: "Poppins";
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+      src: url("fonts/poppins-600.woff2") format("woff2");
+    }
     :root { --bg: #f0f0f0; --ink: #2f3a33; --muted: #6b766e; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       background: var(--bg);
       color: var(--ink);
-      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-family: "Poppins", "Helvetica Neue", Arial, sans-serif;
+      font-weight: 600;
       -webkit-font-smoothing: antialiased;
     }
-    header { text-align: center; padding: 4.5rem 1.5rem 1.5rem; }
+    header { text-align: center; padding: 4rem 1.5rem 1.5rem; }
+    .mark { width: clamp(84px, 12vw, 120px); height: auto; margin: 0 auto 1.5rem; }
     h1 {
-      font-weight: 300;
-      font-size: clamp(2rem, 5vw, 3.25rem);
+      font-weight: 600;
+      font-size: clamp(1.75rem, 4.5vw, 3rem);
       letter-spacing: 0.32em;
       text-transform: uppercase;
       margin-right: -0.32em; /* optically re-centre tracked text */
     }
     h2 {
       margin-top: 0.9rem;
-      font-weight: 400;
-      font-size: clamp(0.95rem, 2vw, 1.15rem);
+      font-weight: 600;
+      font-size: clamp(0.85rem, 2vw, 1.15rem);
       letter-spacing: 0.2em;
       text-transform: uppercase;
       color: var(--muted);
@@ -53,6 +64,7 @@
 </head>
 <body>
   <header>
+    <img class="mark" src="images/rf-mark.svg" width="120" height="82" alt="Resonant Forms logo">
     <h1>Resonant Forms</h1>
     <h2>Grounding Yoga Mat</h2>
   </header>
