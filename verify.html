@@ -25,12 +25,11 @@
       font-weight: 600;
       -webkit-font-smoothing: antialiased;
     }
-    header { text-align: center; padding: 4rem 1.5rem 1.5rem; }
+    header { text-align: center; padding: 2.75rem 1.5rem 0.75rem; }
     header a { color: inherit; text-decoration: none; }
-    /* lockup proportions match ResonantFormsLogo_Moss_FullWords:
-       symbol = 98.8% of the words' width, gap = 13.5% of the words' width */
-    .lockup { width: clamp(220px, 34vw, 380px); margin: 0 auto; }
-    .mark { display: block; width: 98.8%; height: auto; margin: 0 auto 13.5%; }
+    /* lockup: symbol 98.8% of the words' width (as in the FullWords logo), tightened gap */
+    .lockup { width: clamp(180px, 22vw, 280px); margin: 0 auto; }
+    .mark { display: block; width: 98.8%; height: auto; margin: 0 auto 5%; }
     .words { display: block; width: 100%; height: auto; }
     h1 { margin: 0; line-height: 0; }
     h2 {
@@ -39,7 +38,7 @@
       letter-spacing: 0.2em;
       text-transform: uppercase;
       color: var(--moss);
-      margin-top: 1.4rem;
+      margin-top: 1.1rem;
       margin-right: -0.2em;
     }
     main { max-width: 720px; margin: 0 auto; padding: 3rem 1.5rem 5rem; text-align: center; }
