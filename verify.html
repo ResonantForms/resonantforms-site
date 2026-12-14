@@ -27,8 +27,11 @@
     }
     header { text-align: center; padding: 4rem 1.5rem 1.5rem; }
     header a { color: inherit; text-decoration: none; }
-    .mark { display: block; width: clamp(110px, 16vw, 170px); height: auto; margin: 0 auto 1.75rem; }
-    .words { display: block; width: clamp(200px, 32vw, 340px); height: auto; margin: 0 auto; }
+    /* lockup proportions match ResonantFormsLogo_Moss_FullWords:
+       symbol = 98.8% of the words' width, gap = 13.5% of the words' width */
+    .lockup { width: clamp(220px, 34vw, 380px); margin: 0 auto; }
+    .mark { display: block; width: 98.8%; height: auto; margin: 0 auto 13.5%; }
+    .words { display: block; width: 100%; height: auto; }
     h1 { margin: 0; line-height: 0; }
     h2 {
       font-weight: 600;
@@ -46,8 +49,10 @@
 <body>
   <header>
     <a href="/">
-      <img class="mark" src="/images/rf-mark-moss.webp" width="640" height="565" alt="">
-      <h1><img class="words" src="/images/rf-words-moss.webp" width="584" height="168" alt="Resonant Forms"></h1>
+      <div class="lockup">
+      <img class="mark" src="/images/rf-mark-moss.webp" width="865" height="540" alt="">
+      <h1><img class="words" src="/images/rf-words-moss.svg" width="576" height="166" alt="Resonant Forms"></h1>
+    </div>
     </a>
     <h2>Setup &amp; Verification Guide</h2>
   </header>
